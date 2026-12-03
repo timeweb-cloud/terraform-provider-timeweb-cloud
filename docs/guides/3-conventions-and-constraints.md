@@ -77,6 +77,12 @@ location**: pick a `twc_database_preset` whose `type` matches the cluster `type`
 a `twc_k8s_preset` with `type = "master"` for the cluster and `type = "worker"`
 for node groups, etc.
 
+### Kubernetes preset selection
+
+`twc_k8s_preset` selects the first preset matching the supplied filters from the
+[API v2 catalog](https://api.timeweb.cloud/api/v2/presets/k8s).
+Set `location` to select a preset in the intended region.
+
 ## Allowed values (enums)
 
 The values below are enforced by the provider. Using anything else fails at
