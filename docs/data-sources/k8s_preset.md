@@ -2,12 +2,12 @@
 page_title: "twc_k8s_preset Data Source - Timeweb Cloud"
 subcategory: ""
 description: |-
-  Data source that provides bunch of useful parameters for filtering and suitable preset selection. All parameters are filters, so you can use only needed. Available presets may be retrieved from API https://api.timeweb.cloud/api/v1/presets/k8s
+  Selects the first Kubernetes preset matching the supplied filters from the API v2 catalog https://api.timeweb.cloud/api/v2/presets/k8s. Set location to select a preset in the intended region.
 ---
 
 # twc_k8s_preset (Data Source)
 
-Data source that provides bunch of useful parameters for filtering and suitable preset selection. All parameters are filters, so you can use only needed. Available presets [may be retrieved from API](https://api.timeweb.cloud/api/v1/presets/k8s)
+Selects the first Kubernetes preset matching the supplied filters from the [API v2 catalog](https://api.timeweb.cloud/api/v2/presets/k8s). Set `location` to select a preset in the intended region.
 
 ## Примеры использования
 
