@@ -133,7 +133,7 @@ resources like databases and servers). Notable create-only arguments:
 - `twc_database_cluster`: `type`, `hash_type`, `availability_zone`, and the whole
   `admin { }` block.
 - `twc_database_instance`: `name` (the API forbids renaming a database).
-- `twc_k8s_cluster`: `high_availability`, `network_driver`, `ingress`.
+- `twc_k8s_cluster`: `high_availability`, `network_driver`.
 - `twc_k8s_node_group`: `cluster_id`, `name`.
 - `twc_router_dnat_rule`: all fields (`protocol`, `local_ip`, `public_ip`, ports).
 

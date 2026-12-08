@@ -1,5 +1,9 @@
 # Changelog
 
+# [v1.8.6] - 03.12.2026
+
+- feat: Убрано поле ingress при сетапе кластера kubernetes
+
 # [v1.8.5] - 03.12.2026
 
 ## Kubernetes

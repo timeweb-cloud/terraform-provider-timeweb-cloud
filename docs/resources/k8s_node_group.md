@@ -25,7 +25,6 @@ resource "twc_k8s_cluster" "example-k8s-cluster" {
 
   version        = "v1.34.11+k0s.0"
   network_driver = "calico"
-  ingress        = true
 
   preset_id = data.twc_k8s_preset.example-k8s-preset-master.id
 }

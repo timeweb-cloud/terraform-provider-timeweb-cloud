@@ -25,7 +25,6 @@ resource "twc_k8s_cluster" "example-k8s-cluster" {
 
   version        = "v1.34.11+k0s.0"
   network_driver = "calico"
-  ingress        = true
 
   # The number of master nodes is defined by the master preset (see `master_nodes_count`
   # of the twc_k8s_preset data source)
@@ -97,7 +96,6 @@ resource "twc_k8s_cluster" "example-k8s-ha-cluster" {
 - `configuration` (Block List, Max: 1) Configuration for master nodes (see [below for nested schema](#nestedblock--configuration))
 - `description` (String) Description for K8S cluster
 - `high_availability` (Boolean, Deprecated) High Availability for K8S cluster (deprecated, use `master_nodes_count`). Computed as `master_nodes_count > 1`
-- `ingress` (Boolean) Add ingress for K8S cluster
 - `maintenance_slot` (Block List) Maintenance window for cluster (see [below for nested schema](#nestedblock--maintenance_slot))
 - `master_nodes_count` (Number) Number of master nodes (`1` or `3`, `3` means high availability). Can be set only together with `configuration` block: with `preset_id` the number of masters is defined by the master preset (see `master_nodes_count` of `twc_k8s_preset`; currently all master presets have 1 master, so high availability requires `configuration`). Can be increased in place (1 -> 3), decreasing forces cluster re-creation
 - `network_id` (String) ID of VPC for K8S cluster
