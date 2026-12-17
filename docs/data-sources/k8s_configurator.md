@@ -2,12 +2,12 @@
 page_title: "twc_k8s_configurator Data Source - Timeweb Cloud"
 subcategory: ""
 description: |-
-  Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators may be retrieved from API https://api.timeweb.cloud/api/v1/configurator/servers
+  Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators may be retrieved from API https://api.timeweb.cloud/api/v2/configurator/k8s and are verified against /api/v1/configurator/k8s/available https://api.timeweb.cloud/api/v1/configurator/k8s/available.
 ---
 
 # twc_k8s_configurator (Data Source)
 
-Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators [may be retrieved from API](https://api.timeweb.cloud/api/v1/configurator/servers)
+Configurator data source that provides information about available hardware parameters with their restrictions with filtering and selection suitable one. All parameters are filters, so you can use only needed. Available configurators [may be retrieved from API](https://api.timeweb.cloud/api/v2/configurator/k8s) and are verified against [/api/v1/configurator/k8s/available](https://api.timeweb.cloud/api/v1/configurator/k8s/available).
 
 ## Примеры использования
 

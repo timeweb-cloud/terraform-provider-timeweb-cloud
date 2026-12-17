@@ -80,8 +80,12 @@ for node groups, etc.
 ### Kubernetes preset selection
 
 `twc_k8s_preset` selects the first preset matching the supplied filters from the
-[API v2 catalog](https://api.timeweb.cloud/api/v2/presets/k8s).
-Set `location` to select a preset in the intended region.
+[API v2 catalog](https://api.timeweb.cloud/api/v2/presets/k8s) and verifies availability
+against [/api/v1/presets/k8s/available](https://api.timeweb.cloud/api/v1/presets/k8s/available).
+`twc_k8s_configurator` similarly selects from the
+[API v2 configurator catalog](https://api.timeweb.cloud/api/v2/configurator/k8s) and verifies
+availability against [/api/v1/configurator/k8s/available](https://api.timeweb.cloud/api/v1/configurator/k8s/available).
+Set `location` to select a preset or configurator in the intended region.
 
 ## Allowed values (enums)
 

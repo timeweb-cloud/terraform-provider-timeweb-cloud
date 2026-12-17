@@ -2,12 +2,12 @@
 page_title: "twc_k8s_preset Data Source - Timeweb Cloud"
 subcategory: ""
 description: |-
-  Selects the first Kubernetes preset matching the supplied filters from the API v2 catalog https://api.timeweb.cloud/api/v2/presets/k8s. Set location to select a preset in the intended region.
+  Selects the first available Kubernetes preset matching the supplied filters from the API v2 catalog https://api.timeweb.cloud/api/v2/presets/k8s verified against /api/v1/presets/k8s/available https://api.timeweb.cloud/api/v1/presets/k8s/available. Set location to select a preset in the intended region.
 ---
 
 # twc_k8s_preset (Data Source)
 
-Selects the first Kubernetes preset matching the supplied filters from the [API v2 catalog](https://api.timeweb.cloud/api/v2/presets/k8s). Set `location` to select a preset in the intended region.
+Selects the first available Kubernetes preset matching the supplied filters from the [API v2 catalog](https://api.timeweb.cloud/api/v2/presets/k8s) verified against [/api/v1/presets/k8s/available](https://api.timeweb.cloud/api/v1/presets/k8s/available). Set `location` to select a preset in the intended region.
 
 ## Примеры использования
 
